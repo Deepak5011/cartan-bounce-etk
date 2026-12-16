@@ -1,6 +1,6 @@
 {
   "name": "Einstein Toolkit AMR",
-  "image": "einsteintoolkit/jupyter-et:latest",
+  "image": "einsteintoolkit/et-notebook:latest",
   "hostRequirements": {
     "cpus": 4,
     "memory": "8gb"
