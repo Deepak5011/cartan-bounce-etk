@@ -1,4 +1,8 @@
 {
-  "name": "Cartan Bounce ETK",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu"
+  "name": "Einstein Toolkit AMR",
+  "image": "einsteintoolkit/jupyter-et:latest",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb"
+  }
 }
